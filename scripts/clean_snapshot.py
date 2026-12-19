@@ -57,4 +57,11 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    import subprocess
+    import sys
+
     main()
+    subprocess.run(
+        [sys.executable, str(Path(__file__).with_name("remove_phones_snapshot.py"))],
+        check=True,
+    )
